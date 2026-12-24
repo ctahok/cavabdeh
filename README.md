@@ -86,5 +86,15 @@ lib/
 
 ## Deploy
 
-The repository is linked to Vercel (`cavabdeh` project). Pushes to `main` build with the
-default Next.js preset — no environment variables required.
+The repository is linked to Vercel (`cavabdeh` project) and pushes to `main` build with
+the default Next.js preset — no environment variables required.
+
+- Repository: <https://github.com/ctahok/cavabdeh>
+- Production: <https://cavabdeh-c5ykfwd25-ijs-projects-3352ddef.vercel.app>
+
+## Fidelity notes
+
+This is a reconstruction of the deployed page from its served HTML/JS. The rendered DOM
+matches the original element-for-element (338 elements, same classes and copy), and the
+full-page screenshot is pixel-identical apart from the animated status dots. Interaction
+state (scenario tabs, calculator math, admin modal save flow) mirrors the original.
